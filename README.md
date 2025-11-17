@@ -1,1 +1,1 @@
-# Trabalho-Cpf-C-sharp para testas pricípios de clean code
+# Trabalho-Cpf-C-sharp para testas princípios de clean code
